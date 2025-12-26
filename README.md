@@ -42,10 +42,10 @@ YnuETS（Enterprise Ticket System）是一款针对中小型组织内部运维�
 1. 启动 MySQL 服务，执行以下指令创建数据库：
 
    ```
-   CREATE DATABASE ynu_ets CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+   CREATE DATABASE ynuets CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
    ```
 
-2. 导入项目根目录下的 `init_data.sql` 脚本，初始化角色、菜单及系统参数。
+2. 导入项目根目录下的 `ynuets.sql` 脚本，初始化角色、菜单及系统参数。
 
 3. 编辑后端 `src/main/resources/application.yml`，修正数据库 `username` 与 `password`。
 
