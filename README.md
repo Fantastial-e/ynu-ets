@@ -42,22 +42,22 @@ YnuETS（Enterprise Ticket System）是一款针对中大型组织内部运维�
 1. 启动 MySQL 服务，执行以下指令创建数据库：
 
    ```
-   CREATE DATABASE ynu_ets CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+   CREATE DATABASE ynuets CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
    ```
 
-2. 导入项目根目录下的 `init_data.sql` 脚本，初始化角色、菜单及系统参数。
+2. 导入项目根目录下的 `ynuets.sql` 脚本，初始化角色、菜单及系统参数。
 
 3. 编辑后端 `src/main/resources/application.yml`，修正数据库 `username` 与 `password`。
 
 ### 3.3 后端启动流程
 
-1. 在终端进入 `YnuETS/backend` 文件夹。
+1. 在终端进入 `backend/YnuETS`/ 文件夹。
 2. 执行编译指令：`mvn clean install`。
 3. 启动主类 `EtsApplication.java` 或执行 `mvn spring-boot:run`。
 
 ### 3.4 前端启动流程
 
-1. 在终端进入 `YnuETS/frontend` 文件夹。
+1. 在终端进入 `frontend/YnuETS` 文件夹。
 2. 执行依赖安装：`npm install`（若速度慢可使用 `npm install --registry=https://registry.npmmirror.com`）。
 3. 启动开发服务器：`npm run dev`。
 
