@@ -53,7 +53,7 @@ YnuETS（Enterprise Ticket System）是一款针对中小型组织内部运维�
 
 1. 在终端进入 `backend/YnuETS`/ 文件夹。
 2. 执行编译指令：`mvn clean install`。
-3. 启动主类 `EtsApplication.java` 或执行 `mvn spring-boot:run`。
+3. 启动主类 `YnuEtsApplication.java` 或执行 `mvn spring-boot:run`。
 
 ### 3.4 前端启动流程
 
